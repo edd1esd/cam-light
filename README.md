@@ -20,3 +20,7 @@ To accomplish this, we need the following:
 
 ## SETUP 
 <img width="950" height="390" alt="Screenshot 2026-11-05 024150" src="https://github.com/user-attachments/assets/780060df-5c9b-44fe-a0f6-38f14842995b" />
+
+##CAMERA SETUP
+<img width="894" height="703" alt="image" src="https://github.com/user-attachments/assets/a6150730-4201-4e3e-990c-9e841cd37fbd" />
+
